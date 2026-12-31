@@ -46,7 +46,7 @@ footer{background:var(--deep);color:#fff;padding:48px 0 100px}footer p{margin-bo
 @media(max-width:760px){nav{display:none}section{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* FIX: Tombol WA dobel di mobile - Opsi 1 */
+/* FIX: Tombol WA dobel di mobile - Opsi 1 Revisi */
 @media(max-width:760px){
   /* Sembunyikan tombol WA di header kalau layar kecil */
   header .btn.green{ 
@@ -67,17 +67,19 @@ footer{background:var(--deep);color:#fff;padding:48px 0 100px}footer p{margin-bo
   }
 }
 
-/* HP kecil banget: floating jadi ikon doang */
+/* HP kecil banget: floating jadi ikon doang, teks disembunyikan */
 @media(max-width:400px){
   .wa{
     width: 56px;
     height: 56px;
     padding: 0;
     border-radius: 50%;
-    font-size: 0;
     display: flex;
     align-items: center;
     justify-content: center;
+  }
+  .wa .wa-text{
+    display: none; /* Sembunyiin teksnya aja, bukan seluruh button */
   }
   .wa svg{
     margin: 0 !important;
@@ -128,8 +130,4 @@ Se happy itu karena lokasinya tidak jauh dari rumah. Sukses selalu</blockquote><
 <dl><dt>Alamat</dt><dd><address>Jl. Nusa Indah No.4, Randurejo, Ngringo, Kec. Jaten, Kabupaten Karanganyar, Jawa Tengah 57772</address></dd><dt>Jam buka</dt><dd>Senin–Minggu, 08.00–20.00 WIB</dd><dt>Telepon</dt><dd><a href="tel:+6282145672299">0821 4567 2299</a></dd></dl>
 <div class="act"><a class="btn go" href="https://www.google.com/maps/dir/?api=1&amp;destination=Omama+Moms+and+baby+shop&amp;destination_place_id=ChIJk2OAHQAXei4RqiJPsEfGtmI" target="_blank" rel="noopener" data-lead="arah-peta">Buka di Google Maps</a></div></div>
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.1753575759553!2d110.8744423!3d-7.5558499999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a17001d806393%3A0x62b6c647b04f22aa!2sOmama%20Moms%20and%20baby%20shop!5e0!3m2!1sid!2sid!4v1782731052630!5m2!1sid!2sid" title="Peta lokasi Omama Moms and Baby Shop" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></section>
-<section id="faq"><div class="w" style="max-width:820px"><h2>Pertanyaan yang sering diajukan</h2><details open><summary>Di mana lokasi Toko Omama?</summary><p>Omama Moms and Baby Shop berada di Jl. Nusa Indah No.4, Randurejo, Ngringo, Kec. Jaten, Kabupaten Karanganyar, Jawa Tengah 57772.</p></details><details><summary>Jam berapa Toko Omama buka?</summary><p>Setiap hari, Senin sampai Minggu, pukul 08.00–20.00 WIB.</p></details><details><summary>Apa saja yang dijual di Omama?</summary><p>Perlengkapan ibu, bayi, dan anak: popok dan tisu, pakaian ibu hamil, peralatan makan, perawatan bayi, dan mainan edukatif.</p></details><details><summary>Bisakah cek stok sebelum datang?</summary><p>Bisa. Kirim pesan WhatsApp ke 0821 4567 2299 untuk menanyakan ketersediaan barang.</p></details></div></section>
-</main>
-<footer><div class="w"><p><b>Omama Moms &amp; Baby</b></p><p>Jl. Nusa Indah No.4, Randurejo, Ngringo, Kec. Jaten, Kabupaten Karanganyar, Jawa Tengah 57772</p><p>omama7771234@gmail.com</p>
-<p><a href="https://www.facebook.com/profile.php?id=61591432796269">Facebook</a> &nbsp; <a href="https://www.instagram.com/omama.momsbaby">Instagram</a></p><p>© 2026 Omama Moms &amp; Baby. Create by Bayu Nurcahyo. Dibuat dengan CINTA untuk Bunda.</p></div></footer>
-<a class="btn wa" href="https://wa.me/6282145672299?text=Halo%20Omama" target="_blank" rel="noopener" data-lead="wa-float"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" style="vertical-align:-4px;margin-right:8px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2
+<section id="faq"><div class="w" style="max-width:820px"><h2>Pertanyaan yang sering diaj
